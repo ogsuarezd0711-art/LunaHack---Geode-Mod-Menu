@@ -1,0 +1,14 @@
+name: Build Geode Mod (iOS 2.209 Only)
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+jobs:
+  build-ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: geode-sdk/build-geode-mod@main
+        with:
+          target: ios
+          geode: v6.1.0
