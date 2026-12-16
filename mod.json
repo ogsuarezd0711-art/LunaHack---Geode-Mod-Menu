@@ -1,0 +1,14 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"ios": "2.2091"
+	},
+	"id": "ogsuarezd0711-art.lunahack",
+	"name": "LunaHack",
+	"version": "v1.0.0",
+	"developer": "ogsuarezd0711-art",
+	"description": "LunaHack: An advanced iOS-exclusive mod menu for GD 2.209 with floating circle, macro bot, platformer support, unlock all icons, bypasses, custom rewards, rainbow icons, and Globed emoji keybinds.",
+	"platforms": [
+		"ios"
+	]
+}
